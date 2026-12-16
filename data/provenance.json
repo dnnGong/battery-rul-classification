@@ -1,0 +1,38 @@
+{
+  "dataset": "NASA Battery Data Set, repackaged by Patrick Fleith",
+  "primary_reference": "https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/",
+  "downloaded_from": "https://www.kaggle.com/api/v1/datasets/download/patrickfleith/nasa-battery-dataset",
+  "kaggle_page": "https://www.kaggle.com/datasets/patrickfleith/nasa-battery-dataset",
+  "archive_sha256": "787ba917fc381c0bd354f515966b1831191ceb5b26985ee8b0000bb6bf96efee",
+  "archive_bytes": 239496734,
+  "acquired_local_date": "2026-12-07",
+  "operation_counts": {
+    "charge": 2815,
+    "discharge": 2794,
+    "impedance": 1956
+  },
+  "batteries": 34,
+  "metadata_duplicate_rows": 0,
+  "duplicate_battery_test_ids": 0,
+  "missing_discharge_capacity": 25,
+  "cohort": [
+    "B0005",
+    "B0006",
+    "B0007",
+    "B0018"
+  ],
+  "features": [
+    "capacity_ah",
+    "mean_voltage_v",
+    "mean_abs_current_a",
+    "mean_temperature_c",
+    "max_temperature_c",
+    "discharge_duration_s",
+    "discharge_energy_wh",
+    "temperature_rise_c"
+  ],
+  "threshold_ah": 1.4,
+  "cohort_description": "README_05_06_07_18.txt in the downloaded dataset",
+  "scope_note": "Version 1 uses the four-cell documented room-temperature cohort, not all 34 batteries. No claim of auditing all waveform files.",
+  "source_note": "NASA-linked S3 URL returned HTTP 403; the proposal-specified Kaggle package was successfully downloaded. No synthetic data."
+}

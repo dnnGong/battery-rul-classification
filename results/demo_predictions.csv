@@ -1,0 +1,4 @@
+window_id,end_cycle,band,p_low,p_medium,p_high
+B0018_cycle_25,25,HIGH,0.003385,0.253326,0.743289
+B0018_cycle_50,50,MEDIUM,0.009060,0.675398,0.315542
+B0018_cycle_80,80,LOW,0.970209,0.029115,0.000675

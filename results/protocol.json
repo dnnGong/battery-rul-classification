@@ -1,0 +1,38 @@
+{
+  "eol_ah": 1.4,
+  "window": 20,
+  "classes": [
+    "LOW",
+    "MEDIUM",
+    "HIGH"
+  ],
+  "band_width_search_step": 10,
+  "families": [
+    "RNN",
+    "GRU",
+    "LSTM",
+    "LSTM_attention"
+  ],
+  "hidden_sizes": [
+    16,
+    32
+  ],
+  "candidate_epochs": [
+    15,
+    30,
+    60
+  ],
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "batch_size": 32,
+  "learning_rate": 0.003,
+  "weight_decay": 0.0001,
+  "dropout": 0.1,
+  "gradient_clip": 5.0,
+  "loss": "CrossEntropyLoss",
+  "selection": "Whole-cell validation macro-F1, then accuracy, then smaller epoch and hidden size.",
+  "scoring": "Probability ensemble of three seeds. Average macro-F1 and accuracy across held-out cells."
+}

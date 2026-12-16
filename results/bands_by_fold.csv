@@ -1,0 +1,4 @@
+held_out,training_batteries,low_max,medium_max,test_windows
+B0005,"B0006,B0018",30,60,105
+B0006,"B0005,B0018",30,60,89
+B0018,"B0005,B0006",30,60,77
